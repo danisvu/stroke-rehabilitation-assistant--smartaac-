@@ -1,0 +1,8 @@
+{
+  "name": "Stroke Rehabilitation Assistant (SmartAAC)",
+  "description": "A comprehensive tablet-based communication and emergency assistance app for post-stroke rehabilitation, featuring AAC boards, smart TTS, and one-touch SOS.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
